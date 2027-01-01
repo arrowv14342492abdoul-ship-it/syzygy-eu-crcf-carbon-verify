@@ -1,0 +1,5 @@
+SYZYGY EU CRCF Carbon Removals & Carbon Farming Verifier (@syzygy-pqc/eu-crcf-carbon-verify)
+Copyright 2026 Syzygy Holdings B.V. (Netherlands, standalone EU commercial entity).
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+Runtime dependencies: 0 (strictly Node.js >=22.0.0 standard library `node:crypto` only).

@@ -1,0 +1,62 @@
+{
+  "name": "@syzygy-pqc/eu-crcf-carbon-verify",
+  "version": "1.0.0",
+  "description": "Zero-dependency Apache-2.0 (€0 Forever) offline CLI & ESM verifier (20 fail-closed rules: CRCF-01..20) for EU Carbon Removals & Carbon Farming Regulation (EU) 2024/3012 and Commission Delegated Regulation (EU) 2026/2617 QU.A.L.ITY audits, mandatory temporary-unit tagging, >=8% conservative uncertainty discount, reversal liability buffer reconciliation, soil/peatland/biochar/ERW flux checks, SHA-512||SHA3-512 + SHA3-256 Merkle integrity, SARIF 2.1.0 & CycloneDX 1.6 CBOM.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Syzygy Holdings B.V. (Standalone EU Entity)",
+  "homepage": "https://syzygy-pqc.eu/?crcf-carbon=demo",
+  "bugs": {
+    "url": "https://github.com/arrowv14342492abdoul-ship-it/syzygy-eu-crcf-carbon-verify/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arrowv14342492abdoul-ship-it/syzygy-eu-crcf-carbon-verify.git"
+  },
+  "main": "index.mjs",
+  "bin": {
+    "eu-crcf-carbon-verify": "bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "selftest": "node bin/cli.mjs --self-test"
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "src/",
+    "index.mjs",
+    "action.yml",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "eu-crcf",
+    "regulation-2024-3012",
+    "delegated-regulation-2026-2617",
+    "carbon-farming",
+    "carbon-removals",
+    "quality-audit",
+    "mrv",
+    "biochar",
+    "peatland-rewetting",
+    "enhanced-rock-weathering",
+    "zero-dependency",
+    "sarif",
+    "cyclonedx-cbom"
+  ],
+  "dependencies": {},
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

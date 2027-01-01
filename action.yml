@@ -1,0 +1,28 @@
+name: 'SYZYGY EU CRCF Carbon Removals & Carbon Farming QU.A.L.ITY Verifier (20 Rules)'
+description: 'Zero-dependency Apache-2.0 offline 20-rule verifier (CRCF-01..20) for EU Regulation (EU) 2024/3012 & Delegated Regulation (EU) 2026/2617 with OASIS SARIF 2.1.0 & CycloneDX 1.6 CBOM.'
+author: 'Syzygy Holdings B.V.'
+branding:
+  icon: 'shield'
+  color: 'green'
+
+inputs:
+  bundle:
+    description: 'Path to JSON EU CRCF carbon project bundle (omit to run built-in 20-rule golden self-test)'
+    required: false
+    default: ''
+  profile:
+    description: 'Audit profile: all | quality | temporary-units | flux-permanence | integrity'
+    required: false
+    default: 'all'
+  sarif-out:
+    description: 'Optional path to write OASIS SARIF 2.1.0 output'
+    required: false
+    default: ''
+  cbom-out:
+    description: 'Optional path to write OWASP CycloneDX 1.6 CBOM output'
+    required: false
+    default: ''
+
+runs:
+  using: 'node24'
+  main: 'dist/action.mjs'
